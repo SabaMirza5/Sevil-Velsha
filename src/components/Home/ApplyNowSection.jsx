@@ -17,7 +17,7 @@ export default function ApplyNowSection() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.4 }}
-          className="mx-auto mb-5 flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-sm text-[#5c7c99]"
+          className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-full bg-white shadow-sm text-[#5c7c99]"
         >
           <LuUsers />
         </motion.div>
@@ -47,7 +47,7 @@ export default function ApplyNowSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.3 }}
-          className="md:mt-12 mt-5 flex justify-center"
+          className=" mt-5 flex justify-center"
         >
           <button className="group flex items-center md:gap-3 gap-1 border-b border-gray-300 pb-2 uppercase tracking-widest text-[#1A1A1B] font-bold  md:text-sm text-[10px] hover:border-[#5B7C99] transition">
             Apply for Voice Authority Intensive
@@ -57,7 +57,7 @@ export default function ApplyNowSection() {
           </button>
         </motion.div>
 
-        <p className="md:mt-8 mt-5 text-[10px] font-bold uppercase tracking-widest text-[#B0B0B0]">
+        <p className=" mt-5 text-[10px] font-bold uppercase tracking-widest text-[#B0B0B0]">
           No automated systems. Every application reviewed by Sevil personally.
         </p>
       </div>

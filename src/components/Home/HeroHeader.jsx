@@ -3,13 +3,14 @@ import { motion } from "framer-motion";
 export default function HeroHeader() {
   return (
     <section className="bg-[#f8f7f4]">
-      <div className="  p-[5%] grid lg:grid-cols-2 gap-16 items-center">
+      <div className="  md:p-[9%] p-[5%] flex items-center gap-10 lg:flex-row flex-col">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
+          className="lg:w-[70%] w-full"
         >
-          <p className="uppercase font-bold text-xs tracking-widest text-[#C2B280] mb-4">
+          <p className="uppercase font-bold text-xs tracking-widest text-[#C2B280] ">
             — Presence Defined.
           </p>
 
@@ -24,7 +25,7 @@ export default function HeroHeader() {
             who feel underestimated when they speak English.
           </p>
 
-          <div className="mt-10 bg-white rounded-xl p-6 shadow-sm max-w-2xl md:w-full">
+          <div className="mt-10 bg-white rounded-xl p-6 shadow-sm ">
             <p className="font-medium text-[#1A1A1B] font-garamond text-2xl">
               You are intelligent.
             </p>
@@ -71,7 +72,8 @@ export default function HeroHeader() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex justify-center lg:justify-end"
+          className="flex justify-center lg:justify-end  lg:w-[30%] w-full"
+           
         >
           <div className="w-[280px] sm:w-[340px] md:w-full lg:w-[400px] rounded-2xl overflow-hidden shadow-xl">
             <img
